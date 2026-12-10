@@ -190,3 +190,9 @@ Latest owner-supplied PDF published without changing its contents.
 - ChatGPT portfolio version 30 deployed successfully from de5890741b5efd4cfbefddaa45e27b2bd6735bb2, deployment appgdep_6afc7d907fe08191aa8ebfee19e92a64.
 - The Sites package uses exactly the same dist bytes as the GitHub release. Direct HTTP verification of the live Sites PDF returned 403 in this environment; do not describe that download as byte-verified.
 - Resume link includes its content-hash version to refresh caches. No portfolio career/project copy changed.
+
+## Portfolio links — 10 December 2026
+
+- GitHub Pages deployed `e2d1c99cc9bdf3924e9db57cf46d52d2e162951c`. Workflow `48550183922` passed validation, deployment and live asset verification.
+- ChatGPT Sites version 31 deployed successfully from `b08b4ec6d7d8e29341a0af57114cf71563cc4115` at https://sundar-reddy-portfolio.sundarreddyr.chatgpt.site.
+- Trusearch links to https://www.trusearch.ai/. The portfolio uses the new LinkedIn URL and the owner-managed Drive resume folder. The direct PDF link serves the updated resume as a compatibility copy.
