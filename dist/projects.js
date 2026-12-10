@@ -4,7 +4,7 @@ window.portfolioProjects = [
     "id": "agentic",
     "mark": "AE",
     "name": "Agentic Engg",
-    "company": "Trumetric.AI (part of Specbee)",
+    "company": "Trusearch (part of Specbee)",
     "dates": "Apr 2026 — Present",
     "period": "Role period",
     "draft": false,
@@ -39,7 +39,7 @@ window.portfolioProjects = [
         "As the team grew, delegated more feature work while staying hands-on with critical delivery blockers and production readiness."
       ]
     ],
-    "companyUrl": "https://www.specbee.com/",
+    "companyUrl": "https://www.trusearch.ai/",
     "role": "Technical Lead",
     "highlights": [
       [
@@ -56,7 +56,7 @@ window.portfolioProjects = [
     "id": "trusearch",
     "mark": "TS",
     "name": "trusearch",
-    "company": "Trumetric.AI (part of Specbee)",
+    "company": "Trusearch (part of Specbee)",
     "role": "Technical Lead",
     "dates": "Apr 2026 — Present",
     "period": "Role period",
@@ -105,8 +105,8 @@ window.portfolioProjects = [
     ],
     "liveUrl": "https://www.hcghospitals.com/",
     "liveLabel": "Explore my live work at HCG Hospitals",
-    "companyUrl": "https://www.specbee.com/",
-    "projectUrl": "https://www.drupalreleases.com/project/search-api-trusearch",
+    "companyUrl": "https://www.trusearch.ai/",
+    "projectUrl": "https://www.trusearch.ai/",
     "inlineLinks": [
       {
         "text": "vector embeddings",

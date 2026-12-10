@@ -40,7 +40,7 @@ Buildless HTML/CSS/JavaScript: `dist/` is editable source, not generated output.
 
 - Render actual unordered lists with bold lead labels. Start relevant bullets with the real problem, then the engineering decision and result. Describe new features directly; do not invent a problem or metric. Preserve story order and useful depth.
 - Give each project one or two supported hero highlights using one shared layout. Follow with bullets, optional technical disclosure, then stack. Keep useful product and walkthrough links.
-- Use "Trumetric.AI (part of Specbee)" linked to `https://www.specbee.com/`. Exclude "Team of 5"; Finance's team of three is supported.
+- Use "Trusearch (part of Specbee)" linked to `https://www.trusearch.ai/`. Exclude "Team of 5"; Finance's team of three is supported.
 - Preserve Trusearch's **p95 below 300 ms**. Never substitute stale p99 claims. Analytics' **>1 minute → 2–3 seconds** refers to the MySQL-to-ClickHouse migration; do not conflate it with other reporting-service benchmarks.
 - Keep Analytics' replication technical disclosure. Versioned updates/deletes describe this implementation, not a ClickHouse limitation. Do not guess the replication library's upstream URL.
 - Read the current supplied resume before resume-based factual changes. Flag substantive professional updates for other profiles, but do not modify/publish them without authorization.

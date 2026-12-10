@@ -70,7 +70,7 @@ ranges stay intact; narrow layouts move complete ranges above company content.
 ## Structure and preserved copy
 
 Navigation: Home, Career Journey, Skills, Contact. Career precedes Skills.
-Resume is a separate PDF download. Exact titles: "The Journey so far",
+Resume is a separate link to the owner-managed Google Drive folder. Exact titles: "The Journey so far",
 "The tools behind the work", "Say Hi". Do not restore Blog/Notebook/About.
 Keep Sundar Reddy wordmark, SR favicon, themes, persistent theme selection,
 accessible native dialogs, focus restoration, scroll locking, and reduced motion.
@@ -80,18 +80,17 @@ Hero: "Building systems with / Agentic Engineering."
 Supporting copy: "I'm a technical lead currently building Enterprise Search,
 Back-end systems and leading teams effectively in this AI Engineering era."
 
-Current-company copy: "Currently at Trumetric.AI (part of Specbee), leading
+Current-company copy: "Currently at Trusearch (part of Specbee), leading
 Trusearch: privacy-first enterprise search with Agentic search & AI Overview."
 
-Company link: `https://www.specbee.com/`; do not use the unavailable Trumetric
-website. Contact: `sundarreddy022@gmail.com`,
-`https://linkedin.com/in/sundarreddy022`, `https://x.com/sundarreddyr`.
+Company display link: `https://www.trusearch.ai/`. Contact: `sundarreddy022@gmail.com`,
+`https://www.linkedin.com/in/sundarreddyr/`, `https://x.com/sundarreddyr`.
 
 ## Career facts
 
 | Employer / education | Role | Dates |
 | --- | --- | --- |
-| Trumetric.AI (part of Specbee) | Technical Lead | Apr 2026–Present |
+| Trusearch (part of Specbee) | Technical Lead | Apr 2026–Present |
 | Livine | Technical Lead | Apr 2025–Mar 2026 |
 | Livine | Software Developer | Apr 2022–Mar 2025 |
 | Lumen Technologies | Software Development Consultant I | Jan 2022–Mar 2022 |
@@ -127,7 +126,7 @@ never upgrade to p99. Cross-encoder reranking initially adds ~10× latency;
 bounded workload and Caffeine L1 caching. RAG Overview with citations/actions,
 Granite/vLLM on EC2 evaluation, tenant-scoped MCP in Claude, Query DSL exploration,
 GEO guidance, onboarding/go-live feedback. Links: `https://www.hcghospitals.com/`,
-`https://www.drupalreleases.com/project/search-api-trusearch`,
+`https://www.trusearch.ai/`,
 `https://huggingface.co/abhinand/MedEmbed-small-v0.1`.
 
 **Grower App** — End-to-end ownership → BLE weighing → Offline sync & concurrency
@@ -234,3 +233,7 @@ Grower preview scenes advance every 1.8 seconds (previously 2.8), retaining redu
 ## Latest resume PDF — 17 November 2026
 
 Owner supplied Sundar_Reddy_R_Resume(2).pdf and requested replacing the portfolio download on GitHub Pages and the existing ChatGPT portfolio mirror. Serve the exact uploaded bytes as dist/assets/Sundar_Reddy_Resume.pdf; keep the stable download filename and use a content-hash query on the link to refresh browser caches. SHA-256: 03d6c2121ea6305b093c9a93afb854e9cce50642444b00258854782783dc5261. This updates the downloadable file only; do not infer permission to rewrite portfolio career or project copy.
+
+## Resume link — 9 December 2026
+
+Keep the portfolio Resume button pointed to the owner-managed [Resume folder](https://drive.google.com/drive/u/0/folders/1KROcB3wjmy9TvtTCB2rhjfsD_OxOZP7n). The owner manages resume versions inside that folder. The bundled PDF is a compatibility copy for existing direct links. The Drive folder is the source for future resume updates.
